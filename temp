@@ -1,0 +1,42 @@
+
+
+public class Main {
+    public static void main(String[] args) {
+        UserInterface(args);
+    }
+
+    public static void UserInterface(String[] args) {
+        String value = args[0];
+        if (value.equalsIgnoreCase("exit")) {
+            System.out.println("quiting");
+        } else if (value.equalsIgnoreCase("add")) {
+            String discription = args[1];
+            if (discription.equalsIgnoreCase("--desc")) {
+                String typeofDesc = args[2];
+                System.out.println("file reading input place");
+                String AmountFlag = args[3];
+                if (AmountFlag.equalsIgnoreCase("--amount")) {
+                    int Amount = Integer.valueOf(args[4]);
+                    //amount will be added to file
+                } else {
+                    System.out.println("invalid ");
+
+                }
+            } else if (value.equalsIgnoreCase("update")) {
+                //
+
+            } else if (value.equalsIgnoreCase("Delete")) {
+                //
+            } else if (value.equalsIgnoreCase("summarise")) {
+                //
+            } else {
+                System.out.println("invalid input");
+
+            }
+
+        }
+
+    }
+}
+javac -cp "../lib/picocli-4.7.6.jar" ExpenseTracker.java ExpenseLogic.java
+java -cp ".:../lib/picocli-4.7.6.jar" ExpenseTracker add --amount 20 --description "Lunch"
