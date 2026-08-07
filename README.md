@@ -51,31 +51,31 @@ ExpenseTracker
 ### Add an Expense
 
 ```bash
-java ExpenseTracker add --amount 200 --description "Food"
+java -cp "lib/picocli-4.7.6.jar:src" ExpenseTracker add --amount 200 --description "Food"
 ```
 
 ### List Expenses
 
 ```bash
-java ExpenseTracker list
+java -cp "lib/picocli-4.7.6.jar:src" ExpenseTracker list
 ```
 
 ### Delete an Expense
 
 ```bash
-java ExpenseTracker delete --id 1
+java -cp "lib/picocli-4.7.6.jar:src" ExpenseTracker delete --id 1
 ```
 
 ### View Total Summary
 
 ```bash
-java ExpenseTracker summary
+java -cp "lib/picocli-4.7.6.jar:src" ExpenseTracker summary
 ```
 
 ### View Monthly Summary
 
 ```bash
-java ExpenseTracker summary --month 7
+java -cp "lib/picocli-4.7.6.jar:src" ExpenseTracker summary --month 7
 ```
 
 ---
